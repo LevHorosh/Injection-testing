@@ -1,0 +1,21 @@
+groups:
+  - name: attack_rates
+    rules:
+      # SQLi
+      - record: sqli_attacks_1m
+        expr: increase(sqli_attacks_total[1m])
+      - record: sqli_attacks_5m
+        expr: increase(sqli_attacks_total[5m])
+
+      # XSS
+      - record: xss_attacks_1m
+        expr: increase(xss_attacks_total[1m])
+      - record: xss_attacks_5m
+        expr: increase(xss_attacks_total[5m])
+
+      # Command injections
+      - record: command_attacks_1m
+        expr: increase(command_attacks_total[1m])
+      - record: command_attacks_5m
+        expr: increase(command_attacks_total[5m])
+

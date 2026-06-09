@@ -1,0 +1,14 @@
+{
+  "name": "demo/php-security-app",
+  "description": "Простой PHP-проект с авторизацией, детектированием SQLi/XSS и метриками для Prometheus.",
+  "require": {
+    "php": "^8.2",
+    "ext-pdo": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  }
+}
+
